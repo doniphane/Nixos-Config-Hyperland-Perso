@@ -1,0 +1,3 @@
+2026-05-19 11:45:36.556 [info] update#setState disabled
+2026-05-19 11:45:36.556 [info] update#ctor - updates are disabled as there is no update URL
+2026-05-19 11:48:45.415 [info] Extension host with pid 9312 exited with code: 0, signal: unknown.

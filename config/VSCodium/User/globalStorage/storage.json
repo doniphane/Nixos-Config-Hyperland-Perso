@@ -1,0 +1,83 @@
+{
+    "telemetry.sqmId": "",
+    "telemetry.machineId": "ccfc677be76b768b9d87a7050eb9b760ca8b33b45a8357a8a9087674b1f4fa75",
+    "telemetry.devDeviceId": "4cf2cb7e-15c1-4790-b8e1-47e1afe9eb92",
+    "backupWorkspaces": {
+        "workspaces": [],
+        "folders": [
+            {
+                "folderUri": "file:///home/noelson/Desktop/Nixos-Config-Hyperland-Perso"
+            }
+        ],
+        "emptyWindows": [
+            {
+                "backupFolder": "1779176219999"
+            }
+        ]
+    },
+    "windowControlHeight": 35,
+    "profileAssociations": {
+        "workspaces": {
+            "file:///home/noelson/Desktop/Nixos-Config-Hyperland-Perso": "__default__profile__"
+        },
+        "emptyWindows": {
+            "1779176219999": "__default__profile__"
+        }
+    },
+    "theme": "vs-dark",
+    "themeBackground": "#1f1f1f",
+    "windowSplash": {
+        "zoomLevel": 0,
+        "baseTheme": "vs-dark",
+        "colorInfo": {
+            "foreground": "#cccccc",
+            "background": "#1f1f1f",
+            "editorBackground": "#1f1f1f",
+            "titleBarBackground": "#181818",
+            "titleBarBorder": "#2b2b2b",
+            "activityBarBackground": "#181818",
+            "activityBarBorder": "#2b2b2b",
+            "sideBarBackground": "#181818",
+            "sideBarBorder": "#2b2b2b",
+            "statusBarBackground": "#181818",
+            "statusBarBorder": "#2b2b2b",
+            "statusBarNoFolderBackground": "#1f1f1f"
+        },
+        "layoutInfo": {
+            "sideBarSide": "left",
+            "editorPartMinWidth": 220,
+            "titleBarHeight": 35,
+            "activityBarWidth": 48,
+            "sideBarWidth": 235,
+            "auxiliaryBarWidth": 0,
+            "statusBarHeight": 22,
+            "windowBorder": false
+        }
+    },
+    "windowsState": {
+        "lastActiveWindow": {
+            "folder": "file:///home/noelson/Desktop/Nixos-Config-Hyperland-Perso",
+            "backupPath": "/home/noelson/.config/VSCodium/Backups/5fc0fefa90178431702e7dccacd5befb",
+            "uiState": {
+                "mode": 1,
+                "x": 12,
+                "y": 68,
+                "width": 941,
+                "height": 1000
+            }
+        },
+        "openedWindows": []
+    },
+    "windowSplashWorkspaceOverride": {
+        "layoutInfo": {
+            "sideBarWidth": 235,
+            "auxiliaryBarWidth": 300,
+            "workspaces": {
+                "a56e2142dbfe7fcb9a5d0b566b1fe300": {
+                    "sideBarVisible": true,
+                    "auxiliaryBarVisible": false
+                }
+            }
+        }
+    }
+}

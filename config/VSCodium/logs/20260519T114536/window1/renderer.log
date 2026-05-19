@@ -1,0 +1,12 @@
+2026-05-19 11:45:37.412 [info] Started local extension host with pid 9312.
+2026-05-19 11:45:38.772 [error] Cannot read properties of undefined (reading 'extensionId'): TypeError: Cannot read properties of undefined (reading 'extensionId')
+    at t (vscode-file://vscode-app/nix/store/00y0hsg1876i7xki8zsyb8pfghx32hh5-vscodium-1.106.27818/lib/vscode/resources/app/out/vs/workbench/workbench.desktop.main.js:4125:2745)
+    at mDt.recommendRemoteExtensionIfNeeded (vscode-file://vscode-app/nix/store/00y0hsg1876i7xki8zsyb8pfghx32hh5-vscodium-1.106.27818/lib/vscode/resources/app/out/vs/workbench/workbench.desktop.main.js:4125:3497)
+2026-05-19 11:45:41.083 [info] [perf] Render performance baseline is 20ms
+2026-05-19 11:48:46.245 [info] Started local extension host with pid 12709.
+2026-05-19 11:48:46.448 [info] ChatSessionStore: Migrating 0 chat sessions from storage service to file system
+2026-05-19 11:48:47.436 [error] Cannot read properties of undefined (reading 'extensionId'): TypeError: Cannot read properties of undefined (reading 'extensionId')
+    at t (vscode-file://vscode-app/nix/store/00y0hsg1876i7xki8zsyb8pfghx32hh5-vscodium-1.106.27818/lib/vscode/resources/app/out/vs/workbench/workbench.desktop.main.js:4125:2745)
+    at mDt.recommendRemoteExtensionIfNeeded (vscode-file://vscode-app/nix/store/00y0hsg1876i7xki8zsyb8pfghx32hh5-vscodium-1.106.27818/lib/vscode/resources/app/out/vs/workbench/workbench.desktop.main.js:4125:3497)
+2026-05-19 11:48:48.963 [info] [perf] Render performance baseline is 18ms
+2026-05-19 11:49:00.396 [error] [Extension Host] GET /repos/doniphane/Nixos-Config-Hyperland-Perso - 404 with id 9784:9B71C:46673F4:436C781:6A0C15EB in 864ms

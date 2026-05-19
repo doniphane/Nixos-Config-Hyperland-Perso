@@ -1,0 +1,154 @@
+2026-05-19 11:45:38.567 [info] [main] Log level: Info
+2026-05-19 11:45:38.567 [info] [main] Validating found git in: "git"
+2026-05-19 11:45:38.567 [info] [main] Using git "2.51.2" from "git"
+2026-05-19 11:45:38.567 [info] [Model][doInitialScan] Initial repository scan started
+2026-05-19 11:45:38.567 [info] [Model][doInitialScan] Initial repository scan completed - repositories (0), closed repositories (0), parent repositories (0), unsafe repositories (0)
+2026-05-19 11:48:49.758 [info] [main] Log level: Info
+2026-05-19 11:48:49.758 [info] [main] Validating found git in: "git"
+2026-05-19 11:48:49.758 [info] [main] Using git "2.51.2" from "git"
+2026-05-19 11:48:49.758 [info] [Model][doInitialScan] Initial repository scan started
+2026-05-19 11:48:49.758 [info] > git rev-parse --show-toplevel [12ms]
+2026-05-19 11:48:49.758 [info] fatal: not a git repository (or any of the parent directories): .git
+2026-05-19 11:48:49.758 [info] [Model][doInitialScan] Initial repository scan completed - repositories (0), closed repositories (0), parent repositories (0), unsafe repositories (0)
+2026-05-19 11:48:52.494 [info] > git init -b main [31ms]
+2026-05-19 11:48:52.501 [info] > git rev-parse --show-toplevel [3ms]
+2026-05-19 11:48:52.551 [info] > git rev-parse --git-dir --git-common-dir --show-superproject-working-tree [45ms]
+2026-05-19 11:48:52.562 [info] [Model][openRepository] Opened repository (path): /home/noelson/Desktop/Nixos-Config-Hyperland-Perso
+2026-05-19 11:48:52.562 [info] [Model][openRepository] Opened repository (real path): /home/noelson/Desktop/Nixos-Config-Hyperland-Perso
+2026-05-19 11:48:52.562 [info] [Model][openRepository] Opened repository (kind): repository
+2026-05-19 11:48:52.576 [info] > git config --get commit.template [6ms]
+2026-05-19 11:48:52.585 [info] [Git][getRemotes] No remotes found in the git config file
+2026-05-19 11:48:52.589 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/main refs/remotes/main [4ms]
+2026-05-19 11:48:52.590 [warning] [Git][getBranch] No such branch: main
+2026-05-19 11:48:52.602 [info] > git status -z -uall [6ms]
+2026-05-19 11:48:52.603 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [2ms]
+2026-05-19 11:48:52.619 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/main refs/remotes/main [8ms]
+2026-05-19 11:48:52.619 [warning] [Git][getBranch] No such branch: main
+2026-05-19 11:48:52.620 [error] [GitHistoryProvider][resolveHEADMergeBase] Failed to resolve merge base for main: Error: No such branch: main.
+2026-05-19 11:48:52.621 [info] > git config --get commit.template [3ms]
+2026-05-19 11:48:52.626 [info] [Git][getRemotes] No remotes found in the git config file
+2026-05-19 11:48:52.631 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/main refs/remotes/main [5ms]
+2026-05-19 11:48:52.632 [warning] [Git][getBranch] No such branch: main
+2026-05-19 11:48:52.643 [info] > git status -z -uall [7ms]
+2026-05-19 11:48:52.643 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [3ms]
+2026-05-19 11:48:52.709 [info] > git log --format=%H%n%aN%n%aE%n%at%n%ct%n%P%n%D%n%B -z --shortstat --diff-merges=first-parent -n50 --skip=0 --topo-order --decorate=full --stdin [2ms]
+2026-05-19 11:48:52.709 [info] fatal: bad revision 'refs/heads/main'
+2026-05-19 11:48:52.710 [error] [GitHistoryProvider][provideHistoryItems] Failed to get history items with options '{"historyItemRefs":["refs/heads/main"],"limit":50,"skip":0}': Failed to execute git {
+  "exitCode": 128,
+  "gitCommand": "log",
+  "stdout": "",
+  "stderr": "fatal: bad revision 'refs/heads/main'\n"
+}
+2026-05-19 11:49:02.411 [info] > git remote add origin https://github.com/doniphane/Nixos-Config-Hyperland-Perso.git [6ms]
+2026-05-19 11:49:02.428 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/main refs/remotes/main [3ms]
+2026-05-19 11:49:02.428 [warning] [Git][getBranch] No such branch: main
+2026-05-19 11:49:02.428 [info] > git config --get commit.template [9ms]
+2026-05-19 11:49:02.446 [info] > git status -z -uall [13ms]
+2026-05-19 11:49:02.448 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [3ms]
+2026-05-19 11:49:02.521 [info] > git push -u origin main [65ms]
+2026-05-19 11:49:02.521 [info] error: src refspec main does not match any
+error: failed to push some refs to 'https://github.com/doniphane/Nixos-Config-Hyperland-Perso.git'
+2026-05-19 11:49:02.545 [info] > git config --get commit.template [12ms]
+2026-05-19 11:49:02.547 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/main refs/remotes/main [2ms]
+2026-05-19 11:49:02.547 [warning] [Git][getBranch] No such branch: main
+2026-05-19 11:49:02.565 [info] > git status -z -uall [7ms]
+2026-05-19 11:49:02.566 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [2ms]
+2026-05-19 11:49:49.419 [info] > git push -u origin main [29ms]
+2026-05-19 11:49:49.419 [info] error: src refspec main does not match any
+error: failed to push some refs to 'https://github.com/doniphane/Nixos-Config-Hyperland-Perso.git'
+2026-05-19 11:49:49.438 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/main refs/remotes/main [4ms]
+2026-05-19 11:49:49.438 [warning] [Git][getBranch] No such branch: main
+2026-05-19 11:49:49.438 [info] > git config --get commit.template [12ms]
+2026-05-19 11:49:49.451 [info] > git status -z -uall [7ms]
+2026-05-19 11:49:49.454 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [4ms]
+2026-05-19 11:50:17.900 [info] > git config --get commit.template [7ms]
+2026-05-19 11:50:17.902 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/main refs/remotes/main [3ms]
+2026-05-19 11:50:17.902 [warning] [Git][getBranch] No such branch: main
+2026-05-19 11:50:17.913 [info] > git status -z -uall [7ms]
+2026-05-19 11:50:17.915 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [3ms]
+2026-05-19 11:50:21.250 [info] > git log --format=%H%n%aN%n%aE%n%at%n%ct%n%P%n%D%n%B -z --shortstat --diff-merges=first-parent -n50 --skip=0 --topo-order --decorate=full --stdin [2ms]
+2026-05-19 11:50:21.250 [info] fatal: bad revision 'refs/heads/main'
+2026-05-19 11:50:21.251 [error] [GitHistoryProvider][provideHistoryItems] Failed to get history items with options '{"historyItemRefs":["refs/heads/main"],"limit":50,"skip":0}': Failed to execute git {
+  "exitCode": 128,
+  "gitCommand": "log",
+  "stdout": "",
+  "stderr": "fatal: bad revision 'refs/heads/main'\n"
+}
+2026-05-19 11:50:25.316 [info] > git push -u origin main [15ms]
+2026-05-19 11:50:25.316 [info] error: src refspec main does not match any
+error: failed to push some refs to 'https://github.com/doniphane/Nixos-Config-Hyperland-Perso.git'
+2026-05-19 11:50:25.332 [info] > git config --get commit.template [8ms]
+2026-05-19 11:50:25.335 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/main refs/remotes/main [6ms]
+2026-05-19 11:50:25.335 [warning] [Git][getBranch] No such branch: main
+2026-05-19 11:50:25.347 [info] > git status -z -uall [7ms]
+2026-05-19 11:50:25.348 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [2ms]
+2026-05-19 11:51:02.274 [info] > git show --textconv :configuration.nix [7ms]
+2026-05-19 11:51:02.280 [info] > git ls-files --stage -- configuration.nix [6ms]
+2026-05-19 11:51:02.292 [info] > git hash-object -t tree /dev/null [13ms]
+2026-05-19 11:51:02.292 [warning] [GitFileSystemProvider][readFile] File not found - git:/home/noelson/Desktop/Nixos-Config-Hyperland-Perso/configuration.nix.git?%7B%22path%22%3A%22%2Fhome%2Fnoelson%2FDesktop%2FNixos-Config-Hyperland-Perso%2Fconfiguration.nix%22%2C%22ref%22%3A%22%22%7D
+2026-05-19 11:51:02.296 [info] > git hash-object -t tree /dev/null [4ms]
+2026-05-19 11:51:02.296 [warning] [GitFileSystemProvider][stat] File not found - git:/home/noelson/Desktop/Nixos-Config-Hyperland-Perso/configuration.nix.git?%7B%22path%22%3A%22%2Fhome%2Fnoelson%2FDesktop%2FNixos-Config-Hyperland-Perso%2Fconfiguration.nix%22%2C%22ref%22%3A%22%22%7D
+2026-05-19 11:51:02.552 [info] > git check-ignore -v -z --stdin [3ms]
+2026-05-19 11:51:03.138 [info] > git config --get commit.template [6ms]
+2026-05-19 11:51:03.140 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/main refs/remotes/main [3ms]
+2026-05-19 11:51:03.140 [warning] [Git][getBranch] No such branch: main
+2026-05-19 11:51:03.149 [info] > git status -z -uall [6ms]
+2026-05-19 11:51:03.151 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [3ms]
+2026-05-19 11:51:29.215 [info] > git config --get commit.template [6ms]
+2026-05-19 11:51:29.216 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/main refs/remotes/main [2ms]
+2026-05-19 11:51:29.216 [warning] [Git][getBranch] No such branch: main
+2026-05-19 11:51:29.228 [info] > git status -z -uall [6ms]
+2026-05-19 11:51:29.230 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [3ms]
+2026-05-19 11:51:29.465 [info] > git log --format=%H%n%aN%n%aE%n%at%n%ct%n%P%n%D%n%B -z --shortstat --diff-merges=first-parent -n50 --skip=0 --topo-order --decorate=full --stdin [2ms]
+2026-05-19 11:51:29.465 [info] fatal: bad revision 'refs/heads/main'
+2026-05-19 11:51:29.475 [error] [GitHistoryProvider][provideHistoryItems] Failed to get history items with options '{"historyItemRefs":["refs/heads/main"],"limit":50,"skip":0}': Failed to execute git {
+  "exitCode": 128,
+  "gitCommand": "log",
+  "stdout": "",
+  "stderr": "fatal: bad revision 'refs/heads/main'\n"
+}
+2026-05-19 11:51:46.778 [info] > git add -A -- . [8ms]
+2026-05-19 11:51:46.800 [info] > git -c user.useConfigOnly=true commit --quiet --allow-empty-message --file - [14ms]
+2026-05-19 11:51:46.818 [info] > git config --get commit.template [4ms]
+2026-05-19 11:51:46.834 [info] > git config --get commit.template [3ms]
+2026-05-19 11:51:46.841 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/main refs/remotes/main [2ms]
+2026-05-19 11:51:46.858 [info] > git status -z -uall [9ms]
+2026-05-19 11:51:46.858 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [1ms]
+2026-05-19 11:51:46.907 [info] > git push [24ms]
+2026-05-19 11:51:46.907 [info] fatal: The current branch main has no upstream branch.
+To push the current branch and set the remote as upstream, use
+
+    git push --set-upstream origin main
+
+To have this happen automatically for branches without a tracking
+upstream, see 'push.autoSetupRemote' in 'git help config'.
+2026-05-19 11:51:46.926 [info] > git log --format=%H%n%aN%n%aE%n%at%n%ct%n%P%n%D%n%B -z --shortstat --diff-merges=first-parent -n50 --skip=0 --topo-order --decorate=full --stdin [20ms]
+2026-05-19 11:51:46.932 [info] > git config --get commit.template [11ms]
+2026-05-19 11:51:46.947 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/main refs/remotes/main [3ms]
+2026-05-19 11:51:47.088 [info] > git status -z -uall [135ms]
+2026-05-19 11:51:47.088 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [130ms]
+2026-05-19 11:51:47.322 [info] > git show --textconv :configuration.nix [17ms]
+2026-05-19 11:51:47.324 [info] > git ls-files --stage -- configuration.nix [8ms]
+2026-05-19 11:51:47.331 [info] > git cat-file -s 1c2645dd5fa317efe34e9d0a0d4619a0339280d7 [2ms]
+2026-05-19 11:51:47.385 [info] > git blame --root --incremental a67d355abfa75d6873387259caec341e3df7c535 -- configuration.nix [4ms]
+2026-05-19 11:51:47.996 [info] > git ls-files --stage -- configuration.nix [0ms]
+2026-05-19 11:51:48.003 [info] > git cat-file -s 1c2645dd5fa317efe34e9d0a0d4619a0339280d7 [1ms]
+2026-05-19 11:51:48.012 [info] > git show --textconv :configuration.nix [2ms]
+2026-05-19 11:51:53.101 [info] > git push -u origin main [2639ms]
+2026-05-19 11:51:53.101 [info] To https://github.com/doniphane/Nixos-Config-Hyperland-Perso.git
+ * [new branch]      main -> main
+2026-05-19 11:51:53.116 [info] > git config --get commit.template [7ms]
+2026-05-19 11:51:53.118 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/main refs/remotes/main [2ms]
+2026-05-19 11:51:53.133 [info] > git status -z -uall [7ms]
+2026-05-19 11:51:53.134 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [3ms]
+2026-05-19 11:51:53.156 [info] > git merge-base refs/heads/main refs/remotes/origin/main [11ms]
+2026-05-19 11:51:53.170 [info] > git diff --name-status -z --diff-filter=ADMR --find-renames=50% a67d355abfa75d6873387259caec341e3df7c535...refs/remotes/origin/main -- [7ms]
+2026-05-19 11:51:53.174 [info] > git log --format=%H%n%aN%n%aE%n%at%n%ct%n%P%n%D%n%B -z --shortstat --diff-merges=first-parent -n50 --skip=0 --topo-order --decorate=full --stdin [4ms]
+2026-05-19 11:51:53.217 [info] > git config --get commit.template [4ms]
+2026-05-19 11:51:53.244 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/main refs/remotes/main [19ms]
+2026-05-19 11:51:53.272 [info] > git status -z -uall [9ms]
+2026-05-19 11:51:53.275 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [4ms]
+2026-05-19 11:51:54.067 [info] > git merge-base main origin/main [4ms]
+2026-05-19 11:51:54.311 [info] > git ls-files --stage -- configuration.nix [2ms]
+2026-05-19 11:51:54.319 [info] > git cat-file -s 1c2645dd5fa317efe34e9d0a0d4619a0339280d7 [3ms]
+2026-05-19 11:51:54.330 [info] > git show --textconv :configuration.nix [3ms]

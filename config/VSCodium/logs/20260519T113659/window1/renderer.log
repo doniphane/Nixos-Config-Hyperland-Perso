@@ -1,0 +1,8 @@
+2026-05-19 11:37:01.315 [info] Started local extension host with pid 2384.
+2026-05-19 11:37:01.449 [info] Started initializing default profile extensions in extensions installation folder. file:///home/noelson/.vscode-oss/extensions
+2026-05-19 11:37:01.487 [info] ChatSessionStore: Migrating 0 chat sessions from storage service to file system
+2026-05-19 11:37:01.946 [info] Completed initializing default profile extensions in extensions installation folder. file:///home/noelson/.vscode-oss/extensions
+2026-05-19 11:37:02.232 [error] Cannot read properties of undefined (reading 'extensionId'): TypeError: Cannot read properties of undefined (reading 'extensionId')
+    at t (vscode-file://vscode-app/nix/store/00y0hsg1876i7xki8zsyb8pfghx32hh5-vscodium-1.106.27818/lib/vscode/resources/app/out/vs/workbench/workbench.desktop.main.js:4125:2745)
+    at mDt.recommendRemoteExtensionIfNeeded (vscode-file://vscode-app/nix/store/00y0hsg1876i7xki8zsyb8pfghx32hh5-vscodium-1.106.27818/lib/vscode/resources/app/out/vs/workbench/workbench.desktop.main.js:4125:3497)
+2026-05-19 11:37:04.509 [info] [perf] Render performance baseline is 18ms
